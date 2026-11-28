@@ -42,6 +42,7 @@
               {{ yourls_container_network }}
           register: yourls_network_deletion_result
           changed_when: yourls_container_network in yourls_network_deletion_result.stdout
+          failed_when: yourls_network_deletion_result.rc != 0 and 'not found' not in yourls_network_deletion_result.stderr
 
     - name: Ensure YOURLS path does not exist
       ansible.builtin.file:
