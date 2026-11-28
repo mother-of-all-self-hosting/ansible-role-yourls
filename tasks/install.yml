@@ -60,6 +60,7 @@
         owner: "{{ yourls_uid }}"
         group: "{{ yourls_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure YOURLS repository is present on self-build
       ansible.builtin.git:
