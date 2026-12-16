@@ -19,6 +19,8 @@ yourls_base_path: "/{{ yourls_identifier }}"
 # renovate: datasource=docker depName=yourls versioning=semver
 yourls_version: 1.10.6
 
+yourls_architecture: amd64
+
 yourls_uid: ""
 yourls_gid: ""
 
